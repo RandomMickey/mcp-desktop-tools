@@ -1,0 +1,10 @@
+fastmcp>=3.0
+pillow
+pywinauto
+pyautogui
+edge-tts
+openai-whisper
+openwakeword
+sounddevice
+numpy
+filelock
